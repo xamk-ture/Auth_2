@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Authentication", "Authentication", "{4695A4CC-2808-B473-78D8-BE303A4A5026}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution", "Solution", "{10A33838-64FB-5E8E-9507-BEA84053044A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductApi", "Authentication\Solution\ProductApi\ProductApi.csproj", "{5D0C4004-CC28-0564-A35B-5E961D49C099}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Starter code", "Starter code", "{5BD44C6F-C209-C062-61CF-DC882F560EE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductApi", "Authentication\Starter code\ProductApi\ProductApi.csproj", "{43A29ABD-B399-2C5D-6500-DE4D900E0609}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5D0C4004-CC28-0564-A35B-5E961D49C099}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D0C4004-CC28-0564-A35B-5E961D49C099}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D0C4004-CC28-0564-A35B-5E961D49C099}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D0C4004-CC28-0564-A35B-5E961D49C099}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43A29ABD-B399-2C5D-6500-DE4D900E0609}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43A29ABD-B399-2C5D-6500-DE4D900E0609}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43A29ABD-B399-2C5D-6500-DE4D900E0609}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43A29ABD-B399-2C5D-6500-DE4D900E0609}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10A33838-64FB-5E8E-9507-BEA84053044A} = {4695A4CC-2808-B473-78D8-BE303A4A5026}
+		{5D0C4004-CC28-0564-A35B-5E961D49C099} = {10A33838-64FB-5E8E-9507-BEA84053044A}
+		{5BD44C6F-C209-C062-61CF-DC882F560EE1} = {4695A4CC-2808-B473-78D8-BE303A4A5026}
+		{43A29ABD-B399-2C5D-6500-DE4D900E0609} = {5BD44C6F-C209-C062-61CF-DC882F560EE1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {805CA81C-15BE-4952-8B74-EFCE2D8A36D7}
+	EndGlobalSection
+EndGlobal
